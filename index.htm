@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <title>Carousel Books</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #f5f5f5;
+      padding: 20px;
+    }
+
+    .carousel {
+      display: flex;
+      gap: 16px;
+      overflow-x: auto;
+      padding-bottom: 10px;
+      scroll-snap-type: x mandatory;
+    }
+
+    .card {
+      position: relative;
+      flex: 0 0 260px;
+      background: #fff;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.12);
+      scroll-snap-align: start;
+    }
+
+    .card img {
+      width: 100%;
+      display: block;
+      object-fit: cover;
+    }
+
+    .card-body {
+      padding: 10px 12px;
+      background-color: #9370DB;
+      color: #4A148C;
+      text-align: center;
+    }
+
+    .title {
+      font-weight: 700;
+      font-size: 15px;
+      margin-bottom: 6px;
+    }
+
+    .subtitle {
+      font-size: 12px;
+      color: #6A1B9A;
+      line-height: 1.5;
+      white-space: pre-line;
+    }
+
+    /* ปุ่มใสแบบทับรูป (สำหรับใบที่ 1) */
+    .image-button-wrapper {
+      position: relative;
+    }
+
+    .image-button-wrapper a.overlay-btn {
+      position: absolute;
+      left: 15%;
+      right: 18%;
+      bottom: 10%;
+      top: 85%;
+      display: block;
+      text-decoration: none;
+      /* ทำให้เป็นโซนคลิกใส ๆ */
+    }
+
+    .image-button-wrapper a.overlay-btn span {
+      display: block;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0); /* ใส */
+    }
+
+    /* ให้รูปที่คลิกได้ทั้งใบ (ใช้กับ bubble 2-4) */
+    .link-block {
+      display: block;
+      text-decoration: none;
+      color: inherit;
+    }
+
+  </style>
+</head>
+<body>
+
+  <div class="carousel">
+
+    <!-- BUBBLE 1 -->
+    <div class="card">
+      <div class="image-button-wrapper">
+        <img
+          src="https://img2.pic.in.th/pic/ezgif.com-apng-maker-47fc83cbf625c2b5f.png"
+          alt="image 1"
+        />
+        <a href="http://linecorp.com/" class="overlay-btn" target="_blank" rel="noopener">
+          <span></span>
+        </a>
+      </div>
+    </div>
+
+    <!-- BUBBLE 2 -->
+    <div class="card">
+      <a
+        href="https://www.canva.com/design/DAGploUFwMg/vVQUyFLHzRmM1RRLRV9a3g/edit?utm_content=DAGploUFwMg&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton"
+        class="link-block"
+        target="_blank"
+        rel="noopener"
+      >
+        <img
+          src="https://img5.pic.in.th/file/secure-sv1/ezgif.com-apng-maker-5ea0a785afda7a392.png"
+          alt="ก้าวไปสู่ความสำเร็จ"
+        />
+      </a>
+      <div class="card-body">
+        <div class="title">
+          ชื่อหนังสือ : ก้าวไปสู่ความสำเร็จ
+        </div>
+        <div class="subtitle">
+          แนะนำโดย : นตท.ชนัญชน จันทะคุณ
+          ชั้นปีที่ 2 ตอน 10 เลขที่ 6
+        </div>
+      </div>
+    </div>
+
+    <!-- BUBBLE 3 -->
+    <div class="card">
+      <a
+        href="https://www.canva.com/design/DAGubnLxv1E/BY30iOH634UQCrdfmUmdVw/edit"
+        class="link-block"
+        target="_blank"
+        rel="noopener"
+      >
+        <img
+          src="https://img5.pic.in.th/file/secure-sv1/ezgif.com-apng-maker-6ad279a0e7f845811.png"
+          alt="วิธีการสร้างชีวิตให้ดูดีมีความสุข"
+        />
+      </a>
+      <div class="card-body">
+        <div class="title">
+          ชื่อหนังสือ : วิธีการสร้างชีวิตให้ดูดีมีความสุข
+        </div>
+        <div class="subtitle" style="font-size: 11px;">
+          แนะนำโดย : นตท.ชุติเทพ  เด่นวุฒิวรกาญจน์
+          ชั้นปีที่ 2 ตอน 10 เลขที่ 7
+        </div>
+      </div>
+    </div>
+
+    <!-- BUBBLE 4 -->
+    <div class="card">
+      <a
+        href="https://www.canva.com/design/DAGsSUPo5B4/Ptn5LtSFzudGAVwr2FIknA/watch?utm_content=DAGsSUPo5B4&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=ha8c7382fd5"
+        class="link-block"
+        target="_blank"
+        rel="noopener"
+      >
+        <img
+          src="https://img2.pic.in.th/pic/ezgif.com-apng-maker-8558b617caade2264.png"
+          alt="กฎแห่งแรงสั่นสะเทือนทางความคิด"
+        />
+      </a>
+      <div class="card-body">
+        <div class="title">
+          ชื่อหนังสือ : กฎแห่งแรงสั่นสะเทือนทางความคิด
+        </div>
+        <div class="subtitle" style="font-size: 11px;">
+          แนะนำโดย : นตท.ณัฐพงค์  เทียมสีฟ้า
+          ชั้นปีที่ 2 ตอน 10 เลขที่ 10
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>
